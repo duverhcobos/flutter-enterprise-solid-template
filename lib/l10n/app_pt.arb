@@ -1,0 +1,21 @@
+{
+  "@@locale": "pt",
+  "loginTitle": "Entrar",
+  "emailLabel": "E-mail",
+  "passwordLabel": "Senha",
+  "forgotPassword": "Esqueceu sua senha?",
+  "loginButton": "Entrar",
+  "loginGoogleButton": "Entrar com o Google",
+  "invalidEmailError": "Insira um e-mail com formato válido",
+  "invalidPasswordError": "Mínimo de 6 caracteres obrigatório",
+  "genericAuthError": "Erro de autenticação",
+  "changeLanguageTooltip": "Mudar idioma",
+  "welcomeMessage": "Bem-vindo {name}!",
+  "@welcomeMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}

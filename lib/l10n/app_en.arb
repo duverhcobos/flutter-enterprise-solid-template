@@ -1,0 +1,21 @@
+{
+  "@@locale": "en",
+  "loginTitle": "Sign In",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "forgotPassword": "Forgot your password?",
+  "loginButton": "Sign In",
+  "loginGoogleButton": "Sign in with Google",
+  "invalidEmailError": "Please enter a valid email",
+  "invalidPasswordError": "Minimum 6 characters required",
+  "genericAuthError": "Authentication error",
+  "changeLanguageTooltip": "Change language",
+  "welcomeMessage": "Welcome {name}!",
+  "@welcomeMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}

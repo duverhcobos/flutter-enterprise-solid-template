@@ -1,0 +1,21 @@
+{
+  "@@locale": "es",
+  "loginTitle": "Iniciar Sesión",
+  "emailLabel": "Email",
+  "passwordLabel": "Contraseña",
+  "forgotPassword": "¿Olvidaste tu contraseña?",
+  "loginButton": "Iniciar Sesión",
+  "loginGoogleButton": "Iniciar sesión con Google",
+  "invalidEmailError": "Ingresa un correo con formato válido",
+  "invalidPasswordError": "Mínimo 6 caracteres requeridos",
+  "genericAuthError": "Error de autenticación",
+  "changeLanguageTooltip": "Cambiar idioma",
+  "welcomeMessage": "¡Bienvenido {name}!",
+  "@welcomeMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}
